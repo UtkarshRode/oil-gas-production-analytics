@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.env
+
+venv/
+.venv/
+
+.vscode/
+
+data/raw/
+data/processed/
+
+*.tmp
